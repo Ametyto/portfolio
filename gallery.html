@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/gallery.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+  <title>ART-Gallery</title>
+  <link rel="icon" href="assets/pic/icon.png" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <a id="logo__nav" href="index.html">Ametyto</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <div id="art__nav">
+        <a href="art-about.html">Art</a>
+        •
+        <a href="gallery.html">Gallery</a>
+      </div>
+      <div id="it__nav">
+        <a href="it-about.html">IT</a>
+        •
+        <a href="projects.html">Projects</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="gallery-widget" aria-label="Галерея работ">
+      <div class="gallery-toolbar liquid">
+        <div class="gallery-tags" id="gallery-tags" role="group" aria-label="Фильтр по меткам"></div>
+        <button type="button" class="gallery-reset" id="gallery-reset" hidden>Сбросить</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+      <p class="gallery-empty" id="gallery-empty" hidden>Под выбранные метки пока ничего не найдено.</p>
+    </section>
+
+    <template id="gallery-card-template">
+      <article class="gallery-card super-liquid">
+        <div class="gallery-card__media">
+          <img class="gallery-card__img" loading="lazy" alt="">
+          <img class="gallery-card__preview-full" alt="">
+        </div>
+        <div class="gallery-card__body">
+          <span class="gallery-card__name"></span>
+          <ul class="gallery-card__tags"></ul>
+        </div>
+      </article>
+    </template>
+
+    <dialog class="gallery-lightbox" id="gallery-lightbox">
+      <button type="button" class="gallery-lightbox__close" id="lightbox-close" aria-label="Закрыть">✕</button>
+      <img class="gallery-lightbox__img" id="lightbox-img" alt="">
+      <p class="gallery-lightbox__caption" id="lightbox-caption"></p>
+    </dialog>
+  </main>
+  <script type="module" src="js/gallery.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link rel="icon" href="assets/pic/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a id="logo__nav" href="index.html">Ametyto</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <div id="art__nav">
+                <a href="art-about.html">Art</a>
+                •
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div id="it__nav">
+                <a href="it-about.html">IT</a>
+                •
+                <a href="projects.html">Projects</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="header super-liquid grid-pane">
+            <h1>Мои проекты</h1>
+        </section>
+
+        <section class="super-liquid grid-pane quolix">
+            <div class="project-preview"></div>
+            <details class="accordion">
+            <summary class="accordion__header">
+                <div class="icon"></div>
+                <span>Кволиксы</span>
+                <svg class="accordion__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </summary>
+            <div class="accordion__body">
+            <div class="accordion__content">
+                <p>Интерактивный веб-сервис и лор-портал, посвящённый авторской вселенной кволиксов — вымышленного вида драконов с собственной экосистемой и особенностями. Задача проекта — объединить справочную базу о мире существ, интерактивный визуальный конструктор персонажей и базовый социальный функционал для сохранения и просмотра работ других пользователей.</p>
+                <h3>Стек и архитектура</h3>
+                <ul>
+                    <li>Технологии: Python, Flask, Flask-SQLAlchemy (SQLite) на стороне сервера; HTML, CSS, JavaScript для клиентской логики и интерактивного мейкера.</li>
+                    <li>Архитектура и хранение данных: серверный рендеринг шаблонов через Jinja2, управление пользовательскими сессиями, хранение профилей, загружаемых аватаров и сериализованных параметров созданных персонажей в реляционной базе данных SQLite.</li>
+                    <li>Безопасность и валидация: серверная проверка и фильтрация загружаемых изображений, генерация уникальных имён файлов, санитизация пользовательского ввода и ограничение лимитов на создание сущностей.</li>
+                </ul>
+                <h3>Реализованные функции и возможности</h3>
+                <ul>
+                    <li>Интерактивный конструктор (мейкер): послойная сборка и кастомизация внешности дракона (выбор вида, окраса базы, рисунка, цвета глаз и мутаций) в реальном времени с возможностью присвоить имя и сохранить персонажа в коллекцию.</li>
+                    <li>Система аккаунтов и личный кабинет: регистрация, авторизация, редактирование описания профиля, загрузка пользовательского аватара, управление слотами сохранённых драконов и удаление учётной записи.</li>
+                    <li>Поиск и социальное взаимодействие: поиск других участников платформы по никнейму и просмотр их профилей вместе с коллекциями созданных персонажей, а также тематический раздел с описанием лора и образа жизни кволиксов.</li>
+                </ul>
+                <div class="project-screenshots">
+                    <img src="assets/pic/projects/quolix.png" alt="Главная страница приложения">
+                    <img src="assets/pic/projects/quolix-2.png" alt="Страница товаров в темной теме">
+                    <img src="assets/pic/projects/quolix-3.png" alt="Страница корзины">
+                </div>
+                <p>Все спрайты, слои конструктора и концепт существ созданы и отрисованы автором проекта. Фоновое изображение взято из открытых источников.</p>
+                <a  href="https://github.com/Ametyto/Quolix" target="_blank" class="pill button-more">Ознакомиться на GitHub →</a>
+            </div>
+            </div>
+            </details>
+        </section>
+
+        <section class="super-liquid grid-pane shell">
+            <div class="project-preview"></div>
+            <details class="accordion">
+            <summary class="accordion__header">
+                <div class="icon"></div>
+                <span>UNIX OS SHELL EMULATOR</span>
+                <svg class="accordion__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </summary>
+            <div class="accordion__body">
+            <div class="accordion__content">
+                <p>Учебный прототип эмулятора командной оболочки UNIX-подобной ОС с графическим интерфейсом (GUI), разработанный в рамках университетского задания по конфигурационному управлению. Задача проекта — реализовать минимальный интерактивный терминал с поддержкой переменных окружения, автоматических сценариев запуска и виртуальной файловой системы (VFS) поверх связки Python и веб-интерфейса.</p>
+                <h3>Стек и архитектура</h3>
+                <ul>
+                    <li>Технологии: Python, Eel (бэкенд на Python + фронтенд на HTML, CSS и JavaScript), стандартная библиотека (argparse, hashlib, csv, re, os, getpass, platform).</li>
+                    <li>Архитектура и конфигурация: разделение логики на модули конфигурации (--vfs, --script), окружения, команд, работы с VFS и ядра обработки запросов через Eel; запуск через run.bat или набор .bat-сценариев для разных конфигураций и проверок.</li>
+                    <li>Виртуальная файловая система и интерфейс: хранение древовидной структуры (dir и file) в CSV-файлах с разделителем ; и расчёт контрольной суммы SHA-256 при загрузке; терминальный интерфейс в окне браузера с автопрокруткой, обработкой __EXIT__ и блокировкой лишних горячих клавиш/контекстного меню.</li>
+                </ul>
+                <h3>Реализованные функции и возможности</h3>
+                <ul>
+                    <li>Обработка команд и переменных окружения: парсинг ввода, подстановка переменных $USER, $HOSTNAME и $HOME перед выполнением, проверка существования переменных и корректная обработка ошибок синтаксиса и аргументов.</li>
+                    <li>Встроенные команды: help (список команд и справка по конкретной команде), echo (вывод текста и значений переменных), vfs-info (имя загруженного CSV-образа и его SHA-256 хэш), conf-dump (текущие пути к VFS и стартовому скрипту), exit (закрытие окна эмулятора), а также заготовки cd и ls.</li>
+                    <li>Автозапуск сценариев и тестовые наборы: выполнение последовательности команд из текстового файла при старте приложения (--script) и набор .bat-скриптов с тестовыми CSV-образами и сценариями для проверки штатной работы и ошибочных кейсов.</li>
+                </ul>
+                <div class="project-screenshots"><img src="assets/pic/projects/UNIX-OS-SHELL.png" alt="Пример работы эмулятора"></div>
+                <p>Реализован базовый каркас оболочки с загрузкой VFS, переменных и стартовых скриптов; полноценная навигация по виртуальным каталогам (cd, ls) и работа с содержимым файлов намечены для дальнейшего развития. Подробнее о структуре репозитория, формате CSV и запуске тестов можно узнать на GitHub.</p>
+                <a  href="https://github.com/Ametyto/UNIX-OS-Shell-Emulator" target="_blank" class="pill button-more">Ознакомиться на GitHub →</a>
+            </div>
+            </div>
+            </details>
+        </section>
+
+        <section class="super-liquid grid-pane parfum">
+            <div class="project-preview"></div>
+            <details class="accordion">
+            <summary class="accordion__header">
+                <div class="icon"></div>
+                <span>Клиентское мобильное приложение для интернет-магазина «Ре-парфюм»</span>
+                <svg class="accordion__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </summary>
+            <div class="accordion__body">
+            <div class="accordion__content">
+                <p>Примечание по безопасности: исходный код и учётные данные для доступа не публикуются, так как приложение подключается к реальному REST API действующего магазина.</p>
+                <p>Кроссплатформенный мобильный MVP-клиент для магазина наливной парфюмерии re-parfum.ru, разработанный во время ознакомительной практики в РТУ МИРЭА. Задача проекта — предложить современный, лёгкий для мобильных экранов интерфейс взамен устаревшей веб-версии и связать его с выделенным API магазина.</p>
+                <h3>Стек и архитектура</h3>
+                <ul>
+                    <li>Технологии: React Native, Expo, Expo Router (файловая маршрутизация), TypeScript</li>
+                    <li>Состояние и данные: работа с REST API по HTTP Basic Authentication, загрузка каталога и товаров в JSON, управление корзиной через React Context API без тяжёлых внешних стейт-менеджеров.</li>
+                    <li>Экраны: выбор категорий, список товаров, карточка товара и корзина с пересчётом суммы.</li>
+                </ul>
+                <div class="project-screenshots">
+                    <img src="assets/pic/projects/parfum.png" alt="Главная страница приложения">
+                    <img src="assets/pic/projects/parfum-2.jpg" alt="Страница товаров в темной теме">
+                    <img src="assets/pic/projects/parfum-3.png" alt="Страница корзины">
+                </div>
+                <h3>Ключевые особенности</h3>
+                <ul>
+                    <li>Адаптивная тема: автоматическое переключение между светлой и тёмной темой под системные настройки устройства</li>
+                    <li>Оптимизация списков: настройка виртуализации FlatList позволила плавно листать большие каталоги даже на более слабых устройствах.</li>
+                    <li>Кроссплатформенная проверка: сборка APK для Android через EAS Build и проверка интерфейса на iPadOS через Expo Go.</li>
+                </ul>
+                <p>Реализован базовый клиентский сценарий (каталог, карточка товара, корзина) без оформления заказа и авторизации. В следующих итерациях логично добавить личный кабинет, чекаут, поиск и фильтры.</p>
+            </div>
+            </div>
+            </details>
+        </section>
+    </main>
+
+    <script src="js/projects.js"></script>
+</body>
+
+</html>

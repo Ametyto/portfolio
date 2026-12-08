@@ -1,0 +1,182 @@
+:root{
+    --bg-card: #18191f;
+    --bg-chip: #22242d;
+    --accent-light: rgb(189, 143, 125);
+    --accent-violet: rgb(78, 69, 149);
+    --text-main: #f3f4f6;
+    --text-muted: #9ca3af;
+    --text-active: #14151a;
+    --border: rgba(255, 255, 255, 0.09);
+    --radius: 14px;
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+header{
+    background-color: rgb(14, 15, 38);
+}
+#logo__nav{
+    color: var(--text-main);
+}
+nav, nav a, nav div{
+    color: var(--accent-violet);
+    font-size: 20px;
+}
+nav a:hover{
+    color: var(--text-main);
+    transition-duration: 0.2s;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 300;
+}
+#logo__nav{
+    font-size: 35px;
+    font-family: "Marck Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    padding-left: 10px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+    font-size: 20px;
+}
+nav div{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+nav a{
+    font-weight: 700;
+}
+
+
+
+a{
+    text-decoration: none;
+    color: var(--accent-light);
+    transition-duration: 0.3s;
+}
+a:hover{
+    color: var(--text-main);
+}
+*{
+    color: var(--text-main);
+    font-family: "Cormorant Infant", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 16px;
+}
+h1, h2, h3{
+    font-family: "Yeseva One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+h1{
+    font-size: 30px;
+}
+h2{
+    font-size: 25px;
+}
+body{
+    margin: 0;
+    min-height: calc(100vh - 50px);
+}
+body::before{
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    inset: 0;
+    z-index: -100;
+    pointer-events: none;
+    background-image: url(../assets/pic/meshgradient.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+html{
+    background-color: rgb(14, 15, 38);
+}
+
+main, .content {
+  animation: fadeSlideUp 0.5s ease-out;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.liquid{
+    background: rgba(20, 21, 26, 0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+.super-liquid{
+    background: rgba(20, 21, 26, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+
+.grid-pane {
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+hr{
+    border: none;
+    height: 1px;
+    background: linear-gradient(to left, rgba(255, 255, 255, 0) 0%, var(--text-main) 50%, rgba(255, 255, 255, 0) 100%);
+    width: 100%;
+
+}
+
+@media (max-width: 680px) {
+    nav{
+        gap: 15px;
+    }
+    #logo__nav{
+        font-size: 20px;
+    }
+    nav, nav a, nav div{
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 400px) {
+    #logo__nav{
+        display: none;
+    }
+    header{
+        justify-content: center;
+    }
+}

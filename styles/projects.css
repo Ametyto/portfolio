@@ -1,0 +1,169 @@
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, auto);
+    gap: 15px;
+    margin: 10px 200px;
+}
+
+.accordion {
+    width: 100%;
+    overflow: hidden;
+}
+
+.accordion__header {
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 30px auto 25px;
+    gap: 15px;
+    padding: 16px 20px;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+}
+
+.accordion__header::-webkit-details-marker {
+    display: none;
+}
+
+.accordion__icon {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.accordion.is-open .accordion__icon {
+    transform: rotate(180deg);
+}
+
+.accordion__body {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.accordion.is-open .accordion__body {
+    grid-template-rows: 1fr;
+}
+
+.accordion__content {
+    overflow: hidden;
+}
+
+.accordion__content p {
+    margin: 0;
+    padding: 0 20px 18px;
+}
+
+.icon{
+    height: 25px;
+    width: 25px;
+}
+.quolix .icon{
+    background: url(../assets/pic/projects/icon-quolix.png) no-repeat;
+    background-size: cover;
+}
+.shell .icon{
+    background: url(../assets/pic/projects/icon-shell.ico) no-repeat;
+    background-size: cover;
+}
+.parfum .icon{
+    background: url(../assets/pic/projects/icon-parfum.png) no-repeat;
+    background-size: cover;
+}
+
+section{
+    overflow: hidden;
+}
+
+.project-preview{
+    opacity: 0.7;
+    height:  300px;
+    width: 110%;
+    margin-top: -10px;
+    margin-bottom: 5px;
+    transform: scale(1.05);
+    mask-image: linear-gradient(to bottom, black 20%, transparent 100%);
+}
+.project-preview::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    backdrop-filter: blur(20px);
+    mask-image: linear-gradient(to top, black 30%, transparent 100%);
+}
+.quolix .project-preview{
+    background: url(../assets/pic/projects/quolix.png) no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+}
+.shell .project-preview{
+    background: url(../assets/pic/projects/UNIX-OS-SHELL.png) no-repeat;
+    background-size: cover;
+    background-position: left top;
+}
+.parfum .project-preview{
+    background: url(../assets/pic/projects/parfum-2.jpg) no-repeat;
+    background-size: cover;
+    background-position: top center;
+}
+.project-screenshots{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+.quolix .project-screenshots img{
+    width: 30%;
+}
+.shell .project-screenshots img{
+    width: 90%;
+}
+.parfum .project-screenshots img{
+    width: 30%;
+}
+
+.pill{
+    text-align: center;
+    align-content: center;
+    padding: 0 15px;
+    flex: 1 1 50px;
+    border-radius: 50px;
+    border: solid 1px rgba(0, 0, 0, 0.15);
+    background-color: rgba(31, 34, 36, 0.3);
+}
+.button-more{
+    display: block;
+    height: 60px;
+    width: 70%;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.12s ease;
+    margin: auto;
+}
+.button-more:hover{
+    transform: scale(1.05);
+}
+
+@media (max-width: 1200px) {
+    main{
+        margin: 10px 10%;
+    }
+}
+@media (max-width: 1000px) {
+    .quolix .project-screenshots{
+        flex-wrap: wrap;
+    }
+    .quolix .project-screenshots img{
+        width: 90%;
+    }
+}
+@media (max-width: 600px) {
+    main{
+        margin: 10px 10px;
+    }
+}
+@media (max-width: 500px) {
+    .project-preview{
+        height: 180px;
+    }
+}

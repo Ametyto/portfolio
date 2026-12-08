@@ -1,0 +1,129 @@
+main::before, main::after{
+    content: '';
+    position: fixed;
+    pointer-events: none;
+    min-height: calc(100vh - 50px);
+    position: fixed;
+
+     will-change: transform;
+    transition: transform 0.15s ease-out;
+}
+main::before{
+    background: url(../assets/pic/head_bg.png) no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    z-index: -2;
+    overflow: hidden;
+
+    inset: -20px; 
+
+    transform: translate3d(var(--x, 0px), var(--y, 0px), 0) scale(1.05);
+}
+main::after{
+    background: url(../assets/pic/head_cat.png) no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    z-index: -1;
+    overflow: hidden;
+    
+    inset: -40px;
+
+    transform: translate3d(
+        calc(var(--x, 0px) * 2.5), 
+        calc(var(--y, 0px) * 2.5), 
+        0
+    ) scale(1.1);
+}
+
+*{
+    font-size: 20px;
+}
+h1{
+    font-size: 50px;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+main {
+  position: relative;
+  min-height: calc(100vh - 50px);
+  overflow-x: clip
+}
+
+.container {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  justify-items: end;
+}
+
+.first {
+  align-self: start;
+}
+
+.second {
+  grid-row: 2;
+  align-self: center; 
+}
+
+
+
+main section{
+    background: linear-gradient(to left, rgba(0, 0, 0, 0.767) 0%, rgba(0,0,0,0) 70%);
+    padding: 0px 20px 20px 20px;
+    min-height: calc(100vh - 50px);
+}
+main section, main section a{
+    text-align: right;
+}
+main section{
+    color: aliceblue;
+}
+main section a{
+    width: 80px;
+}
+
+main section p{
+    max-width: 500px;
+}
+
+hr{
+    border: none;
+    height: 2px;
+    background: linear-gradient(to left, rgb(0, 0, 0) 0%, rgba(255, 255, 255, 0) 50%);
+    width: 100%;
+}
+
+@media (max-width: 1600px) {
+    main::before{background-position: 20% center;}
+    main::after{background-position: 20% center;}
+}
+@media (max-width: 680px) {
+    main section{
+        background: rgba(0, 0, 0, 0.5);
+    }
+    .container{
+        justify-content: center;
+        justify-items: center;
+        align-items: center;
+    }
+    .first{
+        text-align: center;
+        align-self: center;
+    }
+    .second{
+        text-align: justify;
+    }
+    hr{
+        background: linear-gradient(to left, rgba(255, 255, 255, 0) 0%, var(--text-main) 50%, rgba(255, 255, 255, 0) 100%);
+    }
+}
+@media (max-width: 500px) {
+    .second, .second p, .second a{
+        font-size: 18px;
+    }
+    h1{
+        font-size: 30px;
+    }
+}
