@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ametyto — Оформление заказа</title>
+    <link rel="icon" href="assets/pic/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/order.css">
+    <link rel="stylesheet" href="styles/theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a id="logo__nav" href="index.html">Ametyto</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <div id="art__nav">
+                <a href="art-about.html">Art</a>
+                •
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div id="it__nav">
+                <a href="it-about.html">IT</a>
+                •
+                <a href="projects.html">Projects</a>
+            </div>
+            <a href="order.html">Заказать</a>
+        </nav>
+    </header>
+
+    <main class="order-page">
+        <section class="page-heading super-liquid">
+            <p class="eyebrow">AMETYTO / COMMISSIONS</p>
+            <h1>Оформление заказа</h1>
+            <p>Расскажите о своей идее — заполните форму, и мы сможем обсудить детали.</p>
+        </section>
+
+        <form class="order-form super-liquid" action="#" method="post" enctype="multipart/form-data">
+            <section class="form-section">
+                <div class="section-title">
+                    <span class="section-number">01</span>
+                    <div>
+                        <h2>Контактные данные</h2>
+                        <p>Как с вами связаться по поводу заказа?</p>
+                    </div>
+                </div>
+                <div class="fields-grid">
+                    <label class="field">
+                        <span>Электронная почта <i>*</i></span>
+                        <input type="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+                    </label>
+                    <label class="field">
+                        <span>Ник в Telegram <i>*</i></span>
+                        <input type="text" name="telegram" placeholder="@username" autocomplete="off" required>
+                    </label>
+                </div>
+            </section>
+
+            <hr>
+
+            <section class="form-section">
+                <div class="section-title">
+                    <span class="section-number">02</span>
+                    <div>
+                        <h2>Информация о заказе</h2>
+                        <p>Выберите направление и укажите желаемые сроки.</p>
+                    </div>
+                </div>
+                <div class="fields-grid">
+                    <label class="field">
+                        <span>Тип заказа <i>*</i></span>
+                        <select name="category" required>
+                            <option value="" disabled selected>Выберите направление</option>
+                            <option value="IT">IT</option>
+                            <option value="ART">ART</option>
+                        </select>
+                    </label>
+                    <label class="field">
+                        <span>Желаемый дедлайн <i>*</i></span>
+                        <select name="deadline" required>
+                            <option value="1-month" selected>Стандартный — 1 месяц</option>
+                            <option value="custom">Свой срок (укажу ниже)</option>
+                        </select>
+                    </label>
+                </div>
+                <label class="field deadline-field">
+                    <span>Если нужен свой срок, укажите дату</span>
+                    <input type="date" name="custom_deadline">
+                    <small>Обратите внимание: сокращённый или нестандартный дедлайн может повлиять на итоговую стоимость работы.</small>
+                </label>
+            </section>
+
+            <hr>
+
+            <section class="form-section">
+                <div class="section-title">
+                    <span class="section-number">03</span>
+                    <div>
+                        <h2>Ваш заказ</h2>
+                        <p>Чем подробнее описание, тем лучше я смогу понять задачу.</p>
+                    </div>
+                </div>
+                <label class="field">
+                    <span>Опишите желаемый результат <i>*</i></span>
+                    <textarea name="description" rows="9" placeholder="Опишите идею, пожелания, требования, референсы, технические детали и всё, что считаете важным..." required></textarea>
+                </label>
+                <label class="field file-field">
+                    <span>Прикрепить файлы <small>(необязательно)</small></span>
+                    <input type="file" name="attachments" multiple>
+                    <small>Можно добавить изображения, референсы, документы и другие материалы.</small>
+                </label>
+            </section>
+
+            <div class="form-footer">
+                <p><i>*</i> — обязательные поля</p>
+                <button type="submit" class="submit-button">Отправить заявку <span aria-hidden="true">→</span></button>
+            </div>
+        </form>
+        <p class="back-link"><a href="index.html">← Вернуться на главную</a></p>
+    </main>
+    <script type="module" src="js/theme.js"></script>
+</body>
+</html>

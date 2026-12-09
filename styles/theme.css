@@ -1,0 +1,29 @@
+html[data-theme="light"] {
+    --accent-light: rgb(145, 112, 179);
+    --accent-violet: rgb(215, 215, 215);
+    --text-main: #3b315e;
+    --bg-chip: #d4c6c9;
+    --text-muted: #555e6d;
+}
+
+html[data-theme="light"] {
+    background-color: #eeeaf4;
+}
+
+html[data-theme="light"] body::before {
+    background-image: url("../assets/pic/meshgradient-light.png");
+}
+
+html[data-theme="light"] header {
+    background-color: rgb(142, 112, 178);
+}
+
+html[data-theme="light"] .price-card, .super-liquid, .button-more, .pill {
+    background-color: rgba(226, 208, 208, 0.3);
+}
+html[data-theme="light"] .liquid {
+    background-color: rgba(231, 200, 189, 0.37);
+}
+html[data-theme="light"] .field textarea, .file-field input[type="file"], .field input, .field select {
+    background-color: #eedad2;
+}
