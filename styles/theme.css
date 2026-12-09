@@ -18,12 +18,21 @@ html[data-theme="light"] header {
     background-color: rgb(142, 112, 178);
 }
 
-html[data-theme="light"] .price-card, .super-liquid, .button-more, .pill {
+html[data-theme="light"] .price-card,
+html[data-theme="light"] .super-liquid,
+html[data-theme="light"] .button-more,
+html[data-theme="light"] .pill {
     background-color: rgba(226, 208, 208, 0.3);
 }
+
 html[data-theme="light"] .liquid {
     background-color: rgba(231, 200, 189, 0.37);
 }
-html[data-theme="light"] .field textarea, .file-field input[type="file"], .field input, .field select {
+
+html[data-theme="light"] .field textarea,
+html[data-theme="light"] .file-field input[type="file"],
+html[data-theme="light"] .field input,
+html[data-theme="light"] .field select {
     background-color: #eedad2;
 }
+
